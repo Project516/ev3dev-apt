@@ -9,18 +9,20 @@ The repository is at `https://project516.dev/ev3dev-apt`, suite `trixie`.
 The SD card image has it set up. On an older trixie card, install the source and key once:
 
 ```sh
-wget https://project516.dev/ev3dev-apt/pool/ev3dev-trixie-archive_2_all.deb
-sudo dpkg -i ev3dev-trixie-archive_2_all.deb
+wget https://project516.dev/ev3dev-apt/ev3dev-trixie-archive.deb
+sudo dpkg -i ev3dev-trixie-archive.deb
 ```
 
-Then upgrade as on any Debian system:
+Then get the ev3dev packages. These options make apt skip the package list of Debian, which is too large for the memory of the EV3:
 
 ```sh
-sudo apt-get update
-sudo apt-get upgrade
+opt="-o Dir::Etc::sourcelist=/dev/null -o APT::Get::List-Cleanup=0 -o Dir::Cache::pkgcache= -o Dir::Cache::srcpkgcache="
+sudo apt-get $opt update
+sudo apt-get $opt install linux-image-ev3dev-ev3
+sudo apt-get $opt upgrade --with-new-pkgs
 ```
 
-Keep the EV3 on its charger. An upgrade can take many minutes, and the kernel is written to the SD card.
+Keep the EV3 on its charger, and do not turn it off during an upgrade. The kernel is written to the SD card.
 
 The key is `3F87 AFF3 E0F9 E287 A89B A0EE 5A32 81F6 0059 F2CE`.
 
@@ -44,7 +46,7 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `libev3devkit-*`, `ev3devkit-data` | [ev3devKit](https://github.com/Project516/ev3devKit) |
 | `libgrx-3.0-*` | [grx](https://github.com/Project516/grx) |
 | `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
-| `ev3dev-trixie-archive` | `archive-package/` in this repository |
+| `ev3dev-trixie-archive`, `linux-image-ev3dev-ev3` | `build-packages.sh` in this repository |
 
 ## Publish
 
