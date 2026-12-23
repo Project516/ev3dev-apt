@@ -22,6 +22,8 @@ sudo apt-get $opt install ev3dev-trixie
 sudo apt-get $opt upgrade --with-new-pkgs
 ```
 
+`ev3dev-trixie` depends on every ev3dev package of the image, so it also installs the ones you removed. Leave out that line to keep them removed.
+
 Keep the EV3 on its charger, and do not turn it off during an upgrade. The kernel is written to the SD card.
 
 The key is `3F87 AFF3 E0F9 E287 A89B A0EE 5A32 81F6 0059 F2CE`.

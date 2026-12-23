@@ -3,7 +3,7 @@
 #
 #   ./build-packages.sh OUTPUT_DIR KERNEL.deb
 #
-# - ev3dev-trixie-archive: the key and the apt source.
+# - ev3dev-trixie-archive: the key, the apt source and its priorities.
 # - linux-image-ev3dev-ev3: depends on the kernel. The name of a kernel package
 #   has the kernel version in it, so apt needs this to find a new one.
 # - ev3dev-trixie: depends on all ev3dev packages of the image.
@@ -24,7 +24,8 @@ a=$pkg/archive
 install -Dm644 archive-package/control "$a/DEBIAN/control"
 install -Dm644 archive-package/ev3dev-trixie.gpg "$a/usr/share/keyrings/ev3dev-trixie.gpg"
 install -Dm644 archive-package/ev3dev-trixie.sources "$a/etc/apt/sources.list.d/ev3dev-trixie.sources"
-echo /etc/apt/sources.list.d/ev3dev-trixie.sources > "$a/DEBIAN/conffiles"
+install -Dm644 archive-package/ev3dev-trixie.pref "$a/etc/apt/preferences.d/ev3dev-trixie.pref"
+(cd "$a" && find etc -type f -printf '/%p\n' | sort) > "$a/DEBIAN/conffiles"
 dpkg-deb --root-owner-group -b "$a" "$out" > /dev/null
 
 name=$(dpkg-deb -f "$kernel" Package)

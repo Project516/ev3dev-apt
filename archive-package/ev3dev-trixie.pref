@@ -1,0 +1,5 @@
+# These are copies of Debian packages. Prefer the ones of Debian, which get the
+# security updates.
+Package: micropython libmbed*
+Pin: release o=ev3dev
+Pin-Priority: 100
