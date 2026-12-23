@@ -49,6 +49,8 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `libgrx-3.0-*` | [grx](https://github.com/Project516/grx) |
 | `micropython-ev3dev2`, `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
 | `micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib) |
+| `pybricks-micropython`, `pybricks-mpy-cross` | [micropython](https://github.com/Project516/micropython), branch `pybricks-ev3dev-trixie`, with [pybricks-micropython](https://github.com/Project516/pybricks-micropython) |
+| `pybricks-micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib), branch `pybricks-ev3dev-trixie` |
 | `ev3dev-trixie`, `ev3dev-trixie-archive`, `linux-image-ev3dev-ev3` | `build-packages.sh` in this repository |
 | `micropython`, `libmbed*` | Unchanged from [Debian](https://packages.debian.org/source/trixie/micropython) ([mbedtls](https://packages.debian.org/source/trixie/mbedtls)), so that an upgrade can install them without the package list of Debian |
 

@@ -1,10 +1,10 @@
 Package: ev3dev-trixie
-Version: 1
+Version: 2
 Architecture: all
 Maintainer: Project516 <138796702+Project516@users.noreply.github.com>
 Section: metapackages
 Priority: optional
-Depends: brickd, brickman, brickrun, console-runner, ev3-config, ev3-systemd, ev3dev-media, ev3dev-rules, ev3dev-tools, ev3dev-trixie-archive, linux-image-ev3dev-ev3, micropython-ev3dev2, python3-ev3dev2
+Depends: brickd, brickman, brickrun, console-runner, ev3-config, ev3-systemd, ev3dev-media, ev3dev-rules, ev3dev-tools, ev3dev-trixie-archive, linux-image-ev3dev-ev3, micropython-ev3dev2, pybricks-micropython, pybricks-micropython-lib, python3-ev3dev2
 Description: ev3dev on Debian trixie (metapackage)
  Depends on the ev3dev packages of the SD card image, so that an upgrade also
  installs the ones that are new.
