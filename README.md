@@ -18,7 +18,7 @@ Then get the ev3dev packages. These options make apt skip the package list of De
 ```sh
 opt="-o Dir::Etc::sourcelist=/dev/null -o APT::Get::List-Cleanup=0 -o Dir::Cache::pkgcache= -o Dir::Cache::srcpkgcache="
 sudo apt-get $opt update
-sudo apt-get $opt install linux-image-ev3dev-ev3
+sudo apt-get $opt install ev3dev-trixie
 sudo apt-get $opt upgrade --with-new-pkgs
 ```
 
@@ -45,8 +45,10 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `fonts-tom-thumb` | [fonts-tom-thumb](https://github.com/Project516/fonts-tom-thumb) |
 | `libev3devkit-*`, `ev3devkit-data` | [ev3devKit](https://github.com/Project516/ev3devKit) |
 | `libgrx-3.0-*` | [grx](https://github.com/Project516/grx) |
-| `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
-| `ev3dev-trixie-archive`, `linux-image-ev3dev-ev3` | `build-packages.sh` in this repository |
+| `micropython-ev3dev2`, `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
+| `micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib) |
+| `ev3dev-trixie`, `ev3dev-trixie-archive`, `linux-image-ev3dev-ev3` | `build-packages.sh` in this repository |
+| `micropython`, `libmbed*` | Unchanged from [Debian](https://packages.debian.org/source/trixie/micropython) ([mbedtls](https://packages.debian.org/source/trixie/mbedtls)), so that an upgrade can install them without the package list of Debian |
 
 ## Publish
 

@@ -6,6 +6,7 @@
 # - ev3dev-trixie-archive: the key and the apt source.
 # - linux-image-ev3dev-ev3: depends on the kernel. The name of a kernel package
 #   has the kernel version in it, so apt needs this to find a new one.
+# - ev3dev-trixie: depends on all ev3dev packages of the image.
 #
 # Needs dpkg-deb. image-build of the ev3dev trixie image runs this too.
 set -euo pipefail
@@ -43,3 +44,7 @@ Description: Linux kernel for the LEGO MINDSTORMS EV3 (metapackage)
  there is one.
 END
 dpkg-deb --root-owner-group -b "$k" "$out" > /dev/null
+
+m=$pkg/meta
+install -Dm644 meta-package/control "$m/DEBIAN/control"
+dpkg-deb --root-owner-group -b "$m" "$out" > /dev/null
