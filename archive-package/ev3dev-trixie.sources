@@ -1,5 +1,5 @@
 Types: deb
-URIs: http://project516.dev/ev3dev-apt
+URIs: https://project516.dev/ev3dev-apt
 Suites: trixie
 Components: main
 Architectures: armel

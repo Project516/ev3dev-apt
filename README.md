@@ -2,14 +2,14 @@
 
 Debian packages for running ev3dev on Debian 13 "trixie" on the LEGO MINDSTORMS EV3 (armel). This is an unofficial build. It is not made or supported by ev3dev.org or LEGO.
 
-The repository is at `http://project516.dev/ev3dev-apt`, suite `trixie`.
+The repository is at `https://project516.dev/ev3dev-apt`, suite `trixie`.
 
 ## Use it on an EV3
 
 The SD card image has it set up. On an older trixie card, install the source and key once:
 
 ```sh
-wget http://project516.dev/ev3dev-apt/pool/ev3dev-trixie-archive_1_all.deb
+wget https://project516.dev/ev3dev-apt/pool/ev3dev-trixie-archive_1_all.deb
 sudo dpkg -i ev3dev-trixie-archive_1_all.deb
 ```
 
