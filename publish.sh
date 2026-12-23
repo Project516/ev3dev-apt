@@ -38,25 +38,28 @@ kernel=$(find "$out/pool" -name 'linux-image-*-ev3_*.deb')
 old=$(mktemp -d)
 trap 'rm -rf "$old"' EXIT
 url=$(git remote get-url origin)
-if git ls-remote --exit-code "$url" gh-pages > /dev/null; then
+rc=0
+git ls-remote --exit-code "$url" gh-pages > /dev/null || rc=$?
+case $rc in
+0)
     git clone -q --depth 1 -b gh-pages "$url" "$old/repo"
     for deb in "$out"/pool/*.deb; do
-        was=$old/repo/pool/$(basename "$deb")
-        if [ -e "$was" ] && ! cmp -s "$deb" "$was"; then
-            # The packages of build-packages.sh have a new timestamp each time.
-            case $(basename "$deb") in
-            ev3dev-trixie-archive_* | linux-image-ev3dev-ev3_*)
-                if diff -q <(dpkg-deb --ctrl-tarfile "$deb" | tar -xO; dpkg-deb --fsys-tarfile "$deb" | tar -xO) \
-                    <(dpkg-deb --ctrl-tarfile "$was" | tar -xO; dpkg-deb --fsys-tarfile "$was" | tar -xO) > /dev/null; then
-                    cp "$was" "$deb"
-                    continue
-                fi ;;
-            esac
-            echo "$(basename "$deb") changed. Give it a new version." >&2
+        name=$(dpkg-deb -f "$deb" Package)
+        version=$(dpkg-deb -f "$deb" Version)
+        was=$(find "$old/repo/pool" -name "${name}_*.deb")
+        [ -n "$was" ] || continue
+        old_version=$(dpkg-deb -f "$was" Version)
+        if dpkg --compare-versions "$version" lt "$old_version"; then
+            echo "$name $version is older than the published $old_version" >&2
+            exit 1
+        elif [ "$version" = "$old_version" ] && ! cmp -s "$deb" "$was"; then
+            echo "$name changed. Give it a version above $version." >&2
             exit 1
         fi
-    done
-fi
+    done ;;
+2) ;; # the first publish
+*) echo "cannot reach $url" >&2; exit 1 ;;
+esac
 
 cd "$out"
 apt-ftparchive packages pool > "$bin/Packages"

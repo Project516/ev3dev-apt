@@ -12,6 +12,8 @@ set -euo pipefail
 out=$(cd "$1" && pwd)
 kernel=$(realpath "$2")
 cd "$(dirname "$0")"
+# The same content gives the same file each time.
+export SOURCE_DATE_EPOCH=1700000000
 
 pkg=$(mktemp -d)
 trap 'rm -rf "$pkg"' EXIT
