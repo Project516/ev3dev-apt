@@ -1,0 +1,9 @@
+Package: ev3dev-trixie-archive
+Version: 1
+Architecture: all
+Maintainer: Project516 <138796702+Project516@users.noreply.github.com>
+Section: misc
+Priority: optional
+Description: apt source and key for ev3dev on Debian trixie
+ Installs the key and the apt source of the ev3dev packages for the LEGO
+ MINDSTORMS EV3, so that apt can upgrade them.

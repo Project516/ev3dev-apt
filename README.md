@@ -1,0 +1,51 @@
+# ev3dev-apt
+
+Debian packages for running ev3dev on Debian 13 "trixie" on the LEGO MINDSTORMS EV3 (armel). This is an unofficial build. It is not made or supported by ev3dev.org or LEGO.
+
+The repository is at `http://project516.dev/ev3dev-apt`, suite `trixie`.
+
+## Use it on an EV3
+
+The SD card image has it set up. On an older trixie card, install the source and key once:
+
+```sh
+wget http://project516.dev/ev3dev-apt/pool/ev3dev-trixie-archive_1_all.deb
+sudo dpkg -i ev3dev-trixie-archive_1_all.deb
+```
+
+Then upgrade as on any Debian system:
+
+```sh
+sudo apt-get update
+sudo apt-get upgrade
+```
+
+Keep the EV3 on its charger. An upgrade can take many minutes, and the kernel is written to the SD card.
+
+The key is `3F87 AFF3 E0F9 E287 A89B A0EE 5A32 81F6 0059 F2CE`.
+
+## Sources
+
+Each package is built from the branch `ev3dev-trixie` of its fork, except where noted.
+
+| Packages | Source |
+|---|---|
+| `linux-image-*` | [ev3-kernel](https://github.com/Project516/ev3-kernel), branch `ev3dev-trixie-next`, with [lego-linux-drivers](https://github.com/Project516/lego-linux-drivers) |
+| `brickman` | [brickman](https://github.com/Project516/brickman) |
+| `brickd` | [brickd](https://github.com/Project516/brickd) |
+| `brickrun` | [brickrun](https://github.com/Project516/brickrun) |
+| `console-runner` | [console-runner](https://github.com/Project516/console-runner) |
+| `ev3-config` | [ev3-config](https://github.com/Project516/ev3-config) |
+| `ev3-systemd` | [ev3-systemd](https://github.com/Project516/ev3-systemd), branch `ev3dev-trixie-next` |
+| `ev3dev-media` | [ev3dev-media](https://github.com/Project516/ev3dev-media) |
+| `ev3dev-rules` | [ev3dev-rules](https://github.com/Project516/ev3dev-rules) |
+| `ev3dev-tools` | [ev3dev-tools](https://github.com/Project516/ev3dev-tools) |
+| `fonts-tom-thumb` | [fonts-tom-thumb](https://github.com/Project516/fonts-tom-thumb) |
+| `libev3devkit-*`, `ev3devkit-data` | [ev3devKit](https://github.com/Project516/ev3devKit) |
+| `libgrx-3.0-*` | [grx](https://github.com/Project516/grx) |
+| `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
+| `ev3dev-trixie-archive` | `archive-package/` in this repository |
+
+## Publish
+
+`publish.sh` takes all current packages, builds the signed repository and pushes it to the `gh-pages` branch. Run it without arguments for the details.
