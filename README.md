@@ -9,8 +9,8 @@ The repository is at `https://project516.dev/ev3dev-apt`, suite `trixie`.
 The SD card image has it set up. On an older trixie card, install the source and key once:
 
 ```sh
-wget https://project516.dev/ev3dev-apt/pool/ev3dev-trixie-archive_1_all.deb
-sudo dpkg -i ev3dev-trixie-archive_1_all.deb
+wget https://project516.dev/ev3dev-apt/pool/ev3dev-trixie-archive_2_all.deb
+sudo dpkg -i ev3dev-trixie-archive_2_all.deb
 ```
 
 Then upgrade as on any Debian system:
