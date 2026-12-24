@@ -45,12 +45,17 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `ev3dev-rules` | [ev3dev-rules](https://github.com/Project516/ev3dev-rules) |
 | `ev3dev-tools` | [ev3dev-tools](https://github.com/Project516/ev3dev-tools) |
 | `fonts-tom-thumb` | [fonts-tom-thumb](https://github.com/Project516/fonts-tom-thumb) |
-| `libev3devkit-*`, `ev3devkit-data` | [ev3devKit](https://github.com/Project516/ev3devKit) |
+| `libev3devkit-*`, `gir1.2-ev3devkit-0.5`, `ev3devkit-data` | [ev3devKit](https://github.com/Project516/ev3devKit) |
 | `libgrx-3.0-*` | [grx](https://github.com/Project516/grx) |
 | `micropython-ev3dev2`, `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
 | `micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib) |
 | `pybricks-micropython`, `pybricks-mpy-cross` | [micropython](https://github.com/Project516/micropython), branch `pybricks-ev3dev-trixie`, with [pybricks-micropython](https://github.com/Project516/pybricks-micropython) |
 | `pybricks-micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib), branch `pybricks-ev3dev-trixie` |
+| `jri-21-ev3` | [openjdk-ev3](https://github.com/Project516/openjdk-ev3), directory `trixie` |
+| `lms2012-compat` | [lms2012-compat](https://github.com/Project516/lms2012-compat), with the assembler [lmsasm](https://github.com/ev3dev/lmsasm) 1.2.0 |
+| `openrobertalab` | [robertalab-ev3dev](https://github.com/Project516/robertalab-ev3dev) |
+| `pixy-rules`, `python3-libpixyusb` | [pixy](https://github.com/Project516/pixy) |
+| `python3-ev3dev` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python), branch `python-ev3dev-trixie` |
 | `ev3dev-trixie`, `ev3dev-trixie-archive`, `linux-image-ev3dev-ev3` | `build-packages.sh` in this repository |
 | `micropython`, `libmbed*` | Unchanged from [Debian](https://packages.debian.org/source/trixie/micropython) ([mbedtls](https://packages.debian.org/source/trixie/mbedtls)), so that an upgrade can install them without the package list of Debian |
 
