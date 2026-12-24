@@ -49,6 +49,7 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `libgrx-3.0-*` | [grx](https://github.com/Project516/grx) |
 | `micropython-ev3dev2`, `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
 | `micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib) |
+| `mpy-cross` | [micropython](https://github.com/Project516/micropython) |
 | `pybricks-micropython`, `pybricks-mpy-cross` | [micropython](https://github.com/Project516/micropython), branch `pybricks-ev3dev-trixie`, with [pybricks-micropython](https://github.com/Project516/pybricks-micropython) |
 | `pybricks-micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib), branch `pybricks-ev3dev-trixie` |
 | `jri-21-ev3` | [openjdk-ev3](https://github.com/Project516/openjdk-ev3), directory `trixie` |

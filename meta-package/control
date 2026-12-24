@@ -4,7 +4,7 @@ Architecture: all
 Maintainer: Project516 <138796702+Project516@users.noreply.github.com>
 Section: metapackages
 Priority: optional
-Depends: brickd, brickman, brickrun, console-runner, ev3-config, ev3-systemd, ev3dev-media, ev3dev-rules, ev3dev-tools, ev3dev-trixie-archive, linux-image-ev3dev-ev3, lms2012-compat, micropython-ev3dev2, pybricks-micropython, pybricks-micropython-lib, python3-ev3dev, python3-ev3dev2
+Depends: brickd, brickman, brickrun, console-runner, ev3-config, ev3-systemd, ev3dev-media, ev3dev-rules, ev3dev-tools, ev3dev-trixie-archive, linux-image-ev3dev-ev3, lms2012-compat, micropython-ev3dev2, mpy-cross, pybricks-micropython, pybricks-micropython-lib, python3-ev3dev, python3-ev3dev2
 Recommends: gir1.2-ev3devkit-0.5, jri-21-ev3, openrobertalab, python3-libpixyusb
 Description: ev3dev on Debian trixie (metapackage)
  Depends on the ev3dev packages of the SD card image, so that an upgrade also
