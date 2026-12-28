@@ -3,3 +3,9 @@
 Package: micropython libmbed*
 Pin: release o=ev3dev
 Pin-Priority: 100
+
+# ev3dev's own kernel does not have the drivers of the LEGO firmware, and its
+# metapackage counts as newer than ours.
+Package: linux-image-ev3dev-ev3
+Pin: origin project516.dev
+Pin-Priority: 995
