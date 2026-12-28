@@ -5,7 +5,8 @@
 #
 # - ev3dev-trixie-archive: the key, the apt source and its priorities.
 # - linux-image-ev3dev-ev3: depends on the kernel. The name of a kernel package
-#   has the kernel version in it, so apt needs this to find a new one.
+#   has the kernel version in it, so apt needs this to find a new one. ev3-config
+#   needs version 58 or higher, for a kernel that supports an initramfs.
 # - ev3dev-trixie: depends on all ev3dev packages of the image.
 #
 # Needs dpkg-deb. image-build of the ev3dev trixie image runs this too.
@@ -34,7 +35,7 @@ k=$pkg/kernel
 mkdir -p "$k/DEBIAN"
 cat > "$k/DEBIAN/control" <<END
 Package: linux-image-ev3dev-ev3
-Version: $version
+Version: 58+$version
 Architecture: armel
 Maintainer: $(sed -n 's/^Maintainer: //p' archive-package/control)
 Section: kernel
