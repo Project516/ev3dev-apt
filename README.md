@@ -37,8 +37,6 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `linux-image-*` | [ev3-kernel](https://github.com/Project516/ev3-kernel), branch `ev3dev-trixie-next`, with [lego-linux-drivers](https://github.com/Project516/lego-linux-drivers) |
 | `brickman` | [brickman](https://github.com/Project516/brickman) |
 | `brickd` | [brickd](https://github.com/Project516/brickd) |
-| `brickrun` | [brickrun](https://github.com/Project516/brickrun) |
-| `console-runner` | [console-runner](https://github.com/Project516/console-runner) |
 | `ev3-config` | [ev3-config](https://github.com/Project516/ev3-config) |
 | `ev3-systemd` | [ev3-systemd](https://github.com/Project516/ev3-systemd), branch `ev3dev-trixie-next` |
 | `ev3dev-media` | [ev3dev-media](https://github.com/Project516/ev3dev-media) |
@@ -50,8 +48,6 @@ Each package is built from the branch `ev3dev-trixie` of its fork, except where 
 | `micropython-ev3dev2`, `python3-ev3dev2` | [ev3dev-lang-python](https://github.com/Project516/ev3dev-lang-python) |
 | `micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib) |
 | `mpy-cross` | [micropython](https://github.com/Project516/micropython) |
-| `pybricks-micropython`, `pybricks-mpy-cross` | [micropython](https://github.com/Project516/micropython), branch `pybricks-ev3dev-trixie`, with [pybricks-micropython](https://github.com/Project516/pybricks-micropython) |
-| `pybricks-micropython-lib` | [micropython-lib](https://github.com/Project516/micropython-lib), branch `pybricks-ev3dev-trixie` |
 | `jri-21-ev3` | [openjdk-ev3](https://github.com/Project516/openjdk-ev3), directory `trixie` |
 | `lms2012-compat` | [lms2012-compat](https://github.com/Project516/lms2012-compat), with the assembler [lmsasm](https://github.com/ev3dev/lmsasm) 1.2.0 |
 | `openrobertalab` | [robertalab-ev3dev](https://github.com/Project516/robertalab-ev3dev) |
