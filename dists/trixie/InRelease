@@ -1,0 +1,34 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: armel
+Codename: trixie
+Components: main
+Date: Wed, 30 Dec 2026 18:21:56 +0000
+Label: ev3dev
+Origin: ev3dev
+Suite: trixie
+MD5Sum:
+ 8713dcf2d6a507d350562641871edfc5            33805 main/binary-armel/Packages
+ 601d7f3688c539569a2aaea2d82e8621            11969 main/binary-armel/Packages.gz
+ 54dc109d916e192a4ee0d874a7349eef            10988 main/binary-armel/Packages.xz
+SHA1:
+ e45cc0d1fb77d4f8e307cf42da085edd7d8cdbec            33805 main/binary-armel/Packages
+ ce028cc984399c372a2c29e51aacd18f53d55313            11969 main/binary-armel/Packages.gz
+ 9d21e78a6525d8ab6d19e28adfd3a7dca703840f            10988 main/binary-armel/Packages.xz
+SHA256:
+ 3dc6810710cdd5c9222dbd75fad24fa22fb3a1f3a9216528d65bf9f388c81bcd            33805 main/binary-armel/Packages
+ 585ce89e908ad355e98f2e53a67c7993d2470e993be686ce6df18f93a80d515d            11969 main/binary-armel/Packages.gz
+ 8497890b6dea74cee9d0d6d13303904e07eb3bb4764b6cda5ff55354aa1689f6            10988 main/binary-armel/Packages.xz
+SHA512:
+ 6039992e72bc9b83ef215ba0397d823b383f25cb20cbbc7e11408db7b0479e631b5168bd8ecad96aedf30482900665ff8f86203d08a6577165ed318791462ce1            33805 main/binary-armel/Packages
+ d1a6c74b62a895778b594c9f4fc7e310baeb15a07fda46b081715e176c1c0db68ab18b1cabc16e7d628c52fd6aac789a22c74e6527755eee477a4fed767810e7            11969 main/binary-armel/Packages.gz
+ c7a421ec52bca88d0e9061cf6c5ec8faa8bdaaca108d5dffde8478568d088a428e28c2afc9e5eace0098583d3f709436905af620ee65579174a67ff4b35381a8            10988 main/binary-armel/Packages.xz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQ/h6/z4Pnih6iboO5aMoH2AFnyzgUCazVLxAAKCRBaMoH2AFny
+zlv1AQCLaDyHvKFzdxbHe3nGEUAndb0qN2Uqw2/fOdb/zg3c3QEAxcmWdr/wTVg5
+F8xICO0geVdFmcjPydlUlxHuKPnbxAA=
+=TwyM
+-----END PGP SIGNATURE-----
