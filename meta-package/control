@@ -1,7 +1,7 @@
 Package: ev3dev-trixie
 Version: 4
 Architecture: all
-Maintainer: Project516 <138796702+Project516@users.noreply.github.com>
+Maintainer: Project516 <project516@project516.dev>
 Section: metapackages
 Priority: optional
 Depends: brickd, brickman, brickrun, ev3-config, ev3-systemd, ev3dev-media, ev3dev-rules, ev3dev-tools, ev3dev-trixie-archive, linux-image-ev3dev-ev3, lms2012-compat, micropython-ev3dev2, mpy-cross, pybricks-micropython, pybricks-micropython-lib, python3-ev3dev, python3-ev3dev2

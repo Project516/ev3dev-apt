@@ -1,7 +1,7 @@
 Package: ev3dev-trixie-archive
 Version: 5
 Architecture: all
-Maintainer: Project516 <138796702+Project516@users.noreply.github.com>
+Maintainer: Project516 <project516@project516.dev>
 Section: misc
 Priority: optional
 Description: apt source and key for ev3dev on Debian trixie
