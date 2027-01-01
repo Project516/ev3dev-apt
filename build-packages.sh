@@ -35,7 +35,7 @@ k=$pkg/kernel
 mkdir -p "$k/DEBIAN"
 cat > "$k/DEBIAN/control" <<END
 Package: linux-image-ev3dev-ev3
-Version: 58+$version
+Version: 59+$version
 Architecture: armel
 Maintainer: $(sed -n 's/^Maintainer: //p' archive-package/control)
 Section: kernel
